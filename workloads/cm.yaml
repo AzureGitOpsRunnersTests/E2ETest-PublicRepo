@@ -4,6 +4,6 @@ metadata:
   name: example-configmap
   namespace: e2e
 data:
-  timestamp: "1796227271"
+  timestamp: "1796228458"
   database: mongodb
   database_uri: mongodb://localhost:27017
